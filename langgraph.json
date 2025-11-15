@@ -1,0 +1,13 @@
+{
+  "dependencies": [
+    "."
+  ],
+  "dockerfile_lines": [],
+  "graphs": {
+    "langgraph_101": "./langgraph_101.py:graph",
+    "travel_chat": "./travel_chat.py:graph"
+
+  },
+  "env": ".env",
+  "python_version": "3.12"
+}

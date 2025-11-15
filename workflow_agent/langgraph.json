@@ -1,0 +1,18 @@
+{
+  "dependencies": [
+    "."
+  ],
+  "dockerfile_lines": [],
+  "graphs": {
+    "simple": "./simple.py:graph",
+    "parallelization": "./parallelization.py:graph",
+    "routing": "./routing.py:graph",
+    "orchestrator-worker": "./orchestrator-worker.py:graph",
+    "evaluator-optimizer": "./evaluator-optimizer.py:graph",
+    "agent_tool": "./agent_tool.py:graph",
+    "agent_node_tool": "./agent_node_tool.py:graph"
+
+  },
+  "env": ".env",
+  "python_version": "3.12"
+}
